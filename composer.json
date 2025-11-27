@@ -46,7 +46,7 @@
         "phpunit/phpunit": "^9.6.21",
         "predis/predis": "^2.3.0",
         "psalm/plugin-phpunit": "^0.18.4",
-        "symfony/yaml": "^6.4.13 || ^7.0.0",
+        "symfony/yaml": "^8.0.0",
         "vimeo/psalm": "^4.30.0"
     },
     "conflict": {
